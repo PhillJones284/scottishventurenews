@@ -43,6 +43,8 @@ Check whether `data/raw/YYYY-MM-DD_candidates.json` exists and contains at least
 
 Read `data/raw/YYYY-MM-DD_candidates.json`. Each record contains: `source_slug`, `source_name`, `url`, `title`, `published`, and `text` (full article text already extracted by the Python fetcher). Extract structured investment records from the pre-fetched text. **Do NOT use WebFetch or WebSearch for these.**
 
+Write one output file for **every distinct `source_slug` present in the candidates file**: `data/raw/YYYY-MM-DD_<source_slug>.json`, containing `[]` if none of that source's candidates qualified. Do not skip a source just because it produced no deals — the post-run coverage check treats a missing file as "silently skipped", so an empty array is how you record "evaluated, nothing found".
+
 **Step 2 — Fetch vc_newsrooms sources directly**
 
 Load `config/sources.json` and find all sources with `type: "vc_newsrooms"`, no `rss_url`, and no `direct_fetch_confirmed: true`. The Python fetcher skips these — its httpx client is frequently blocked by bot protection, or the page is JS-rendered and only returns nav junk via plain HTTP. (Sources with `direct_fetch_confirmed: true` are handled by Stage 1a instead — skip those here, they're already in the candidates file.) WebFetch each remaining one directly:
@@ -50,9 +52,9 @@ Load `config/sources.json` and find all sources with `type: "vc_newsrooms"`, no 
 1. Fetch the source's `url`
 2. Scan for investment announcements in the last 90 days — follow article links where needed to get full deal details
 3. Extract structured records using the schema below
-4. Save to `data/raw/YYYY-MM-DD_<source-slug>.json`
+4. Save to `data/raw/YYYY-MM-DD_<source-slug>.json` (`[]` if nothing qualified)
 
-If a source is unreachable, log to `errors.json` and continue.
+If a source is unreachable or times out, append an entry to `errors.json` (required, not optional — this is the only legitimate case for a source to have no output file) and continue.
 
 **Step 2b — Fetch route_to_scraper sources directly**
 
@@ -61,9 +63,9 @@ Also find all sources with `route_to_scraper: true` (any `type` — this flag ma
 1. If `rss_url` is set, fetch and parse the feed (title, link, pubDate — description is often absent for these sources). Use your own judgement on each headline to decide if it's plausibly a Scottish investment story — do not require an exact keyword/place-name match in the title, since headlines alone often omit both. For every headline that's plausible or ambiguous, fetch the full article at its link and judge from the full text.
 2. If there's no `rss_url` (or it's unreachable), fall back to fetching `url` (plus `search_path` if set).
 3. Extract structured records using the schema below
-4. Save to `data/raw/YYYY-MM-DD_<source-slug>.json`
+4. Save to `data/raw/YYYY-MM-DD_<source-slug>.json` (`[]` if nothing qualified)
 
-If a source is unreachable, log to `errors.json` and continue.
+If a source is unreachable or times out, append an entry to `errors.json` (required, not optional — this is the only legitimate case for a source to have no output file) and continue.
 
 **Step 2c — Follow up on firecrawl-discovered link candidates**
 

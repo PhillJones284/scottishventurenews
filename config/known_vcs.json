@@ -961,6 +961,31 @@
       ],
       "scotland_active": true,
       "notes": "London-based VC and venture builder founded 2017, focused on \"science-for-impact\" sectors (climate, energy, food/agritech, deep tech, healthtech, financial resilience). ~50 investments to date. Participated in SolarSub's \u00a31.34m seed round (Edinburgh solar cooling tech spinout), reported 2026-09-24/25."
+    },
+    {
+      "canonical_name": "Crane Venture Partners",
+      "aliases": [
+        "Crane",
+        "Crane VP"
+      ],
+      "hq": null,
+      "stage_focus": [
+        "Seed"
+      ],
+      "scotland_active": true,
+      "notes": "Led Expanse's $5.3m seed (University of Edinburgh spinout, announced 2026-10 via PXN Ventures). HQ and wider thesis not verified."
+    },
+    {
+      "canonical_name": "Gabriel Investment Syndicate",
+      "aliases": [
+        "Gabriel Syndicate"
+      ],
+      "hq": null,
+      "stage_focus": [
+        "Seed"
+      ],
+      "scotland_active": true,
+      "notes": "Led GLORIAH's \u00a3600k seed (Edinburgh female health brand, 2026-10, Scottish Enterprise media centre). HQ and wider thesis not verified."
     }
   ]
 }
