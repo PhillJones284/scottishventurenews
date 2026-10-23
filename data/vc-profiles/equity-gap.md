@@ -1,7 +1,7 @@
 ---
 canonical_name: Equity Gap
-last_updated: 2026-09-11
-last_updated_via: "2026-09-11 data pipeline run"
+last_updated: 2026-10-23
+last_updated_via: "2026-10-23 data pipeline run"
 ---
 
 ### Equity Gap
@@ -9,4 +9,4 @@ last_updated_via: "2026-09-11 data pipeline run"
 **Sectors favoured**: Life Sciences, Deep Tech, Other, Space & Defence, Healthtech
 **Stages**: Growth, Seed
 **HQ**: Edinburgh
-**Trajectory**: A new deal since the last refresh (31 August 2026) — Equity Gap led a £725k growth follow-on for Lentitek (7 September 2026), the same Edinburgh company whose £700k seed round it also led back in May 2026. That takes the ledger to three Scottish deals, alongside Quickblock's £0.94m growth round (10 August 2026, co-invested with Scottish Enterprise and Strathclyde Inspire). All three now fall within the trailing six months versus none in the prior period, an increase in cadence from the already-elevated picture noted last time. Three Scottish deals so far in 2026, totalling £2.36m. Equity Gap is an Edinburgh-based angel investment network that also co-invests alongside Scottish Enterprise; leading both of Lentitek's rounds to date suggests a willingness to follow its portfolio companies through successive rounds rather than a one-and-done seed check.
+**Trajectory**: No new Scottish deals since the last refresh (11 September 2026); the most recent remains the £725k Lentitek growth follow-on (7 September 2026). All three deals fall within the trailing six months versus none in the prior six months, an increase from a zero base, though none has been added in the last six weeks. Three Scottish deals so far in 2026, totalling £2.36m, including Quickblock's £0.94m growth round (10 August 2026). Equity Gap is an Edinburgh-based angel investment network that also co-invests alongside Scottish Enterprise; leading both of Lentitek's rounds suggests a willingness to follow portfolio companies through successive rounds.

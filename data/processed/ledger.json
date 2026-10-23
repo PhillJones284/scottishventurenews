@@ -1560,7 +1560,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-08-03",
-    "last_seen": "2026-08-31",
+    "last_seen": "2026-10-23",
     "is_new_this_run": false
   },
   {
@@ -1689,7 +1689,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-08-17",
-    "last_seen": "2026-09-11",
+    "last_seen": "2026-10-23",
     "is_new_this_run": false
   },
   {
@@ -1850,11 +1850,11 @@
       "https://angelcapital.scot/deals/lentitek-strengthens-finances-as-commercial-traction-accelerates/"
     ],
     "source_count": 1,
-    "merge_confidence": null,
+    "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-09-11",
-    "last_seen": "2026-09-11",
-    "is_new_this_run": true
+    "last_seen": "2026-10-23",
+    "is_new_this_run": false
   },
   {
     "id": "strathberry_growth-/-private-equity-(minority-stake)_2026-09-08",
@@ -1945,7 +1945,8 @@
     "company_location": "Unknown",
     "company_sectors": [
       "Deep Tech",
-      "Other"
+      "Other",
+      "advanced materials"
     ],
     "sector_normalised": true,
     "round_type": "Series B",
@@ -1985,7 +1986,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-09-17",
-    "last_seen": "2026-10-04",
+    "last_seen": "2026-10-23",
     "is_new_this_run": false
   },
   {
@@ -2031,8 +2032,8 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-04",
-    "last_seen": "2026-10-04",
-    "is_new_this_run": true
+    "last_seen": "2026-10-23",
+    "is_new_this_run": false
   },
   {
     "id": "solarsub_seed_2026-09-24",
@@ -2077,8 +2078,8 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-04",
-    "last_seen": "2026-10-04",
-    "is_new_this_run": true
+    "last_seen": "2026-10-23",
+    "is_new_this_run": false
   },
   {
     "id": "subsea-micropiles_growth_2026-09-29",
@@ -2117,6 +2118,245 @@
     "duplicate_of": null,
     "first_seen": "2026-10-04",
     "last_seen": "2026-10-04",
+    "is_new_this_run": true
+  },
+  {
+    "id": "nami-surgical_growth-(extension)_2026-10-14",
+    "company_name": "Nami Surgical",
+    "company_location": "Glasgow",
+    "company_sectors": [
+      "Healthtech",
+      "Other"
+    ],
+    "sector_normalised": true,
+    "round_type": "Growth (extension)",
+    "round_type_normalised": false,
+    "amount_original": "\u00a33.4m",
+    "amount_gbp_millions": 3.4,
+    "currency_original": "GBP",
+    "investors": [
+      "Scottish National Investment Bank",
+      "Eos Advisory",
+      "Scottish Enterprise Investment Fund",
+      "Investment Fund for Scotland (Maven)"
+    ],
+    "lead_investor": "Scottish National Investment Bank",
+    "announcement_date": "2026-10-14",
+    "source_url": "https://www.mavencp.com/latest-news/ifs-maven-equity-finance-supports-nami-surgical-funding-round",
+    "source_name": "Maven Capital Partners",
+    "headline": "IFS Maven Equity Finance supports Nami Surgical funding round",
+    "summary": "Nami Surgical secured \u00a33.4m extension led by SNIB; the IFS is managed by Maven.",
+    "confidence": "high",
+    "data_quality_score": 90,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "Nami Surgical has secured \u00a33.4 million in funding, as part of an extension led by the Scottish National Investment Bank.",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+      "https://www.mavencp.com/latest-news/ifs-maven-equity-finance-supports-nami-surgical-funding-round",
+      "https://www.scottish-enterprise-mediacentre.com/news/nami-surgical-secures-gbp-3-4m-to-advance-ultrasonic-technology-for-robotic-assisted-surgery"
+    ],
+    "source_count": 3,
+    "merge_confidence": "definite",
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "mialgae_growth_2026-10-07",
+    "company_name": "MiAlgae",
+    "company_location": "Unknown",
+    "company_sectors": [
+      "Life Sciences",
+      "Other"
+    ],
+    "sector_normalised": true,
+    "round_type": "Growth",
+    "round_type_normalised": true,
+    "amount_original": "\u00a32.5m",
+    "amount_gbp_millions": 2.5,
+    "currency_original": "GBP",
+    "investors": [
+      "Scottish National Investment Bank"
+    ],
+    "lead_investor": "Scottish National Investment Bank",
+    "announcement_date": "2026-10-07",
+    "source_url": "https://edinburgh-innovations.ed.ac.uk/news/2-5m-investment-in-mialgaes-grangemouth-plant",
+    "source_name": "Edinburgh Innovations",
+    "headline": "\u00a32.5m investment in MiAlgae's Grangemouth plant",
+    "summary": "MiAlgae secured \u00a32.5m from the Scottish National Investment Bank for a commercial-scale Omega-3 production facility in Grangemouth.",
+    "confidence": "high",
+    "data_quality_score": 90,
+    "issues": [
+      "location_unknown",
+      "company_not_clearly_scottish"
+    ],
+    "raw_snippet": "Scottish biotech company MiAlgae has secured a \u00a32.5m investment from the Scottish National Investment Bank.",
+    "source_urls": [
+      "https://edinburgh-innovations.ed.ac.uk/news/2-5m-investment-in-mialgaes-grangemouth-plant",
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 2,
+    "merge_confidence": "definite",
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "gloriah_seed_2026-10-05",
+    "company_name": "Gloriah",
+    "company_location": "Edinburgh",
+    "company_sectors": [
+      "Other",
+      "consumer health"
+    ],
+    "sector_normalised": false,
+    "round_type": "Seed",
+    "round_type_normalised": true,
+    "amount_original": "\u00a3600,000",
+    "amount_gbp_millions": 0.6,
+    "currency_original": "GBP",
+    "investors": [
+      "Gabriel Investment Syndicate",
+      "Highland Venture Capital",
+      "Investing Women Angels",
+      "Apollo",
+      "Scottish Enterprise Investment Fund"
+    ],
+    "lead_investor": "Gabriel Investment Syndicate",
+    "announcement_date": "2026-10-05",
+    "source_url": "https://www.scottish-enterprise-mediacentre.com/news/female-focused-brand-gloriah-hits-gbp-600-000-funding-target-to-support-uk-and-us-growth",
+    "source_name": "Scottish Enterprise Media Centre",
+    "headline": "Female-Focused brand GLORIAH hits \u00a3600,000 funding target to support UK and US growth",
+    "summary": "Edinburgh female health brand GLORIAH closed an oversubscribed \u00a3600k seed round led by Gabriel Investment Syndicate to fund UK retail and US entry.",
+    "confidence": "high",
+    "data_quality_score": 90,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "Edinburgh-based GLORIAH has raised \u00a3600,000 in a funding round led by Gabriel Investment Syndicate alongside Highland Venture Capital, Investing Women Angels, Apollo and Scottish Enterprise.",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+      "https://www.scottish-enterprise-mediacentre.com/news/female-focused-brand-gloriah-hits-gbp-600-000-funding-target-to-support-uk-and-us-growth"
+    ],
+    "source_count": 2,
+    "merge_confidence": "definite",
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "danu-robotics_seed_2026-10-10",
+    "company_name": "Danu Robotics",
+    "company_location": "Other Scotland",
+    "company_sectors": [
+      "Other"
+    ],
+    "sector_normalised": false,
+    "round_type": "Seed",
+    "round_type_normalised": true,
+    "amount_original": "$5,000,000",
+    "amount_gbp_millions": 3.705,
+    "currency_original": "USD",
+    "investors": [],
+    "lead_investor": null,
+    "announcement_date": "2026-10-10",
+    "source_url": "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+    "source_name": "Crunchbase",
+    "headline": "",
+    "summary": "",
+    "confidence": "high",
+    "data_quality_score": 65,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "expanse_seed_2026-09-17",
+    "company_name": "Expanse",
+    "company_location": "Edinburgh",
+    "company_sectors": [
+      "AI & Machine Learning"
+    ],
+    "sector_normalised": true,
+    "round_type": "Seed",
+    "round_type_normalised": true,
+    "amount_original": "$5.3m",
+    "amount_gbp_millions": 3.927,
+    "currency_original": "USD",
+    "investors": [
+      "Crane Venture Partners",
+      "PXN Ventures",
+      "angel investors"
+    ],
+    "lead_investor": "Crane Venture Partners",
+    "announcement_date": "2026-09-17",
+    "source_url": "https://www.pxnventures.co.uk/expanse-raises-5-3-million-to-eliminate-guesswork-from-ai-computing/",
+    "source_name": "PXN Ventures",
+    "headline": "Expanse raises $5.3 million to eliminate guesswork from AI computing",
+    "summary": "University of Edinburgh spinout Expanse raised a $5.3m seed led by Crane Venture Partners with PXN Ventures and angels.",
+    "confidence": "high",
+    "data_quality_score": 95,
+    "issues": [],
+    "raw_snippet": "Expanse announced a $5.3 million seed funding round led by Crane Venture Partners, with participation from PXN Ventures and angel investors.",
+    "source_urls": [
+      "https://www.pxnventures.co.uk/expanse-raises-5-3-million-to-eliminate-guesswork-from-ai-computing/"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "harley-haddow_growth_2026-10-21",
+    "company_name": "Harley Haddow",
+    "company_location": "Edinburgh",
+    "company_sectors": [
+      "engineering consultancy"
+    ],
+    "sector_normalised": false,
+    "round_type": "Growth",
+    "round_type_normalised": true,
+    "amount_original": "multi-million pound (undisclosed)",
+    "amount_gbp_millions": null,
+    "currency_original": "GBP",
+    "investors": [
+      "BGF"
+    ],
+    "lead_investor": "BGF",
+    "announcement_date": "2026-10-21",
+    "source_url": "https://scottishfinancialreview.com/2026/10/21/harley-haddow-gets-new-ceo-and-chair-as-bgf-invests/",
+    "source_name": "Scottish Financial Review",
+    "headline": "Harley Haddow gets new CEO and chair as BGF invests",
+    "summary": "BGF completed a multi-million-pound investment in Edinburgh engineering consultancy Harley Haddow to support growth and selective acquisitions; new CEO and chair appointed.",
+    "confidence": "medium",
+    "data_quality_score": 70,
+    "issues": [],
+    "raw_snippet": "BGF said it has completed a multi-million-pound investment in Edinburgh-based engineering consultancy Harley Haddow.",
+    "source_urls": [
+      "https://scottishfinancialreview.com/2026/10/21/harley-haddow-gets-new-ceo-and-chair-as-bgf-invests/"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-10-23",
+    "last_seen": "2026-10-23",
     "is_new_this_run": true
   }
 ]

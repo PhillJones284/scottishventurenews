@@ -430,5 +430,11 @@
     "url": "https://techfundingnews.com",
     "error": "RSS fetch failed: Client error '403 Forbidden' for url 'https://techfundingnews.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 (fell back to page fetch, which succeeded)",
     "timestamp": "2026-10-04T09:01:33.186772+00:00"
+  },
+  {
+    "source": "epidarex-news",
+    "url": "https://epidarex.com/news-2/",
+    "error": "RSS fetch succeeded but no items parsed (fell back to page fetch, which succeeded)",
+    "timestamp": "2026-10-23T10:08:41.618289+00:00"
   }
 ]

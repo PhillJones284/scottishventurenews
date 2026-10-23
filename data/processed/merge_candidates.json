@@ -365,5 +365,14 @@
     "resolved_date": "2026-09-11",
     "resolution_note": "Confirmed with Phill: same deal. Daily Business article (full detail: Soho Square Capital, ~\u00a3100m valuation, BGF exit, board seat) and a same-day Crunchbase stub (blank headline/summary, no amount, no investor named) both cover the same Soho Square Capital minority-stake investment in Strathberry announced 2026-09-08. Merged into the Daily Business record (richer data, data_quality_score 75 vs 40), unioned source_urls to include the Crunchbase link, merge_confidence set to 'definite'.",
     "merged_into": "strathberry_growth-/-private-equity-(minority-stake)_2026-09-08"
+  },
+  {
+    "match_type": "possible",
+    "scope": "against_ledger",
+    "record_a": "nami-surgical_growth-(extension)_2026-10-14",
+    "record_b": "nami-surgical_growth_2026-01-29",
+    "note": "Same company name, different round types ('Growth (extension)' vs 'Seed')",
+    "flagged_date": "2026-10-23",
+    "status": "dismissed"
   }
 ]
