@@ -1853,7 +1853,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-09-11",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-11-27",
     "is_new_this_run": false
   },
   {
@@ -1940,9 +1940,9 @@
     "is_new_this_run": true
   },
   {
-    "id": "igii_series-b_2026-09-16",
+    "id": "igii_series-b_2026-09-17",
     "company_name": "iGii",
-    "company_location": "Unknown",
+    "company_location": "Other Scotland",
     "company_sectors": [
       "Deep Tech",
       "Other",
@@ -1951,28 +1951,28 @@
     "sector_normalised": true,
     "round_type": "Series B",
     "round_type_normalised": true,
-    "amount_original": "\u00a311.7m equity (part of \u00a322.7m combined package, including \u00a311m Scottish Enterprise funding)",
-    "amount_gbp_millions": 11.7,
+    "amount_original": "\u00a322.7m (incl. \u00a311.7m Series B; \u00a311m Scottish Enterprise funding)",
+    "amount_gbp_millions": 22.7,
     "currency_original": "GBP",
     "investors": [
       "Scottish National Investment Bank",
-      "PXN Ventures",
+      "PXN Group",
       "Archangels",
       "Scottish Enterprise Investment Fund"
     ],
     "lead_investor": "Scottish National Investment Bank",
-    "announcement_date": "2026-09-16",
-    "source_url": "https://www.heraldscotland.com/news/26542883.igii-secures-22-7m-amid-plans-scottish-expansion/?ref=rss",
-    "source_name": "The Herald (Business)",
-    "headline": "\u00a322.7m boost for iGii comes with a promise to grow in Scotland",
-    "summary": "Stirling-based deep tech company iGii, maker of the proprietary carbon nanomaterial Gii, secured \u00a322.7m in combined funding to accelerate commercialisation and industrial adoption of its technology. The package comprises an \u00a311.7m Series B led by the Scottish National Investment Bank, with PXN Ventures and Archangels also participating, alongside \u00a311m of Scottish Enterprise funding.",
+    "announcement_date": "2026-09-17",
+    "source_url": "https://angelcapital.scot/deals/igii-secures-22-7m-as-it-targets-the-next-industrial-revolution-in-advanced-materials/",
+    "source_name": "Angel Capital Scotland",
+    "headline": "iGii secures \u00a322.7m as it targets the next industrial revolution in advanced materials",
+    "summary": "iGii announced \u00a322.7m new funding: an \u00a311.7m Series B led by the Scottish National Investment Bank with PXN Group and Archangels, plus \u00a311m from Scottish Enterprise.",
     "confidence": "high",
-    "data_quality_score": 90,
+    "data_quality_score": 95,
     "issues": [
       "location_unknown",
       "company_not_clearly_scottish"
     ],
-    "raw_snippet": "The round comprises an \u00a311.7 million Series B investment led by the Scottish National Investment Bank (\u201cThe Bank\u201d), with additional backing from PXN Ventures and Archangels, alongside \u00a311 million funding from Scottish Enterprise.",
+    "raw_snippet": "The round comprises an \u00a311.7 million Series B investment led by the Scottish National Investment Bank, with additional backing from PXN Group and Archangels, alongside \u00a311 million funding from Scottish Enterprise.",
     "source_urls": [
       "https://angelcapital.scot/deals/igii-secures-22-7m-as-it-targets-the-next-industrial-revolution-in-advanced-materials/",
       "https://archangelsonline.com/igii-secures-22-7m-as-it-targets-the-next-industrial-revolution-in-advanced-materials/",
@@ -1986,7 +1986,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-09-17",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-11-27",
     "is_new_this_run": false
   },
   {
@@ -1994,7 +1994,8 @@
     "company_name": "CSignum",
     "company_location": "Edinburgh",
     "company_sectors": [
-      "Deep Tech"
+      "Deep Tech",
+      "IoT / underwater communications"
     ],
     "sector_normalised": true,
     "round_type": "Growth",
@@ -2032,7 +2033,7 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-04",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-11-27",
     "is_new_this_run": false
   },
   {
@@ -2071,14 +2072,15 @@
     "raw_snippet": "University of Edinburgh graduate startup SolarSub has raised \u00a31.34 million for its cooling technology that helps solar panels run efficiently. The funding round was led by Sustainable Ventures, with participation from Zinc VC, Scottish Enterprise, Old College Capital (OCC) \u2013 the University\u2019s venture investment fund, SFC Capital, the British Business Bank and support from Innovate UK's Investor Partnership grant.",
     "source_urls": [
       "https://edinburgh-innovations.ed.ac.uk/news/student-startup-solarsub-raises-1-3m-for-solar-panel-technology",
+      "https://edinburgh-innovations.ed.ac.uk/news/student-startup-solarsub-raises-13m-for-solar-panel-technology",
       "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
       "https://www.scottish-enterprise-mediacentre.com/news/solarsub-announces-gbp-1-34-million-funding-round-to-advance-passive-solar-cooling-technology"
     ],
-    "source_count": 3,
+    "source_count": 4,
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-04",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-11-27",
     "is_new_this_run": false
   },
   {
@@ -2121,16 +2123,18 @@
     "is_new_this_run": true
   },
   {
-    "id": "nami-surgical_growth-(extension)_2026-10-14",
+    "id": "nami-surgical_bridge_2026-10-14",
     "company_name": "Nami Surgical",
     "company_location": "Glasgow",
     "company_sectors": [
+      "Deep Tech",
       "Healthtech",
-      "Other"
+      "Other",
+      "SaaS & Enterprise Software"
     ],
     "sector_normalised": true,
-    "round_type": "Growth (extension)",
-    "round_type_normalised": false,
+    "round_type": "Bridge",
+    "round_type_normalised": true,
     "amount_original": "\u00a33.4m",
     "amount_gbp_millions": 3.4,
     "currency_original": "GBP",
@@ -2138,20 +2142,20 @@
       "Scottish National Investment Bank",
       "Eos Advisory",
       "Scottish Enterprise Investment Fund",
-      "Investment Fund for Scotland (Maven)"
+      "Investment Fund for Scotland (Maven Capital Partners)"
     ],
     "lead_investor": "Scottish National Investment Bank",
     "announcement_date": "2026-10-14",
-    "source_url": "https://www.mavencp.com/latest-news/ifs-maven-equity-finance-supports-nami-surgical-funding-round",
-    "source_name": "Maven Capital Partners",
-    "headline": "IFS Maven Equity Finance supports Nami Surgical funding round",
-    "summary": "Nami Surgical secured \u00a33.4m extension led by SNIB; the IFS is managed by Maven.",
+    "source_url": "https://www.scottish-enterprise-mediacentre.com/news/nami-surgical-secures-gbp-3-4m-to-advance-ultrasonic-technology-for-robotic-assisted-surgery",
+    "source_name": "Scottish Enterprise Media Centre",
+    "headline": "Nami Surgical secures \u00a33.4m to advance ultrasonic technology for robotic-assisted surgery",
+    "summary": "Glasgow-based Nami Surgical secured \u00a33.4m in a funding round extension led by \u00a32m from the Scottish National Investment Bank, with existing investors Eos Advisory, Scottish Enterprise and the Investment Fund for Scotland (managed by Maven).",
     "confidence": "high",
-    "data_quality_score": 90,
+    "data_quality_score": 100,
     "issues": [
       "investor_unnamed"
     ],
-    "raw_snippet": "Nami Surgical has secured \u00a33.4 million in funding, as part of an extension led by the Scottish National Investment Bank.",
+    "raw_snippet": "Nami has secured \u00a33.4m, as part of a funding round extension led by \u00a32m from the Scottish National Investment Bank.",
     "source_urls": [
       "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
       "https://www.mavencp.com/latest-news/ifs-maven-equity-finance-supports-nami-surgical-funding-round",
@@ -2161,8 +2165,8 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
-    "is_new_this_run": true
+    "last_seen": "2026-11-27",
+    "is_new_this_run": false
   },
   {
     "id": "mialgae_growth_2026-10-07",
@@ -2202,8 +2206,8 @@
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
-    "is_new_this_run": true
+    "last_seen": "2026-11-27",
+    "is_new_this_run": false
   },
   {
     "id": "gloriah_seed_2026-10-05",
@@ -2211,7 +2215,8 @@
     "company_location": "Edinburgh",
     "company_sectors": [
       "Other",
-      "consumer health"
+      "consumer health",
+      "consumer health / femtech"
     ],
     "sector_normalised": false,
     "round_type": "Seed",
@@ -2239,15 +2244,16 @@
     ],
     "raw_snippet": "Edinburgh-based GLORIAH has raised \u00a3600,000 in a funding round led by Gabriel Investment Syndicate alongside Highland Venture Capital, Investing Women Angels, Apollo and Scottish Enterprise.",
     "source_urls": [
+      "https://angelcapital.scot/deals/female-focused-brand-gloriah-hits-600000-funding-target-to-support-uk-and-us-growth/",
       "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
       "https://www.scottish-enterprise-mediacentre.com/news/female-focused-brand-gloriah-hits-gbp-600-000-funding-target-to-support-uk-and-us-growth"
     ],
-    "source_count": 2,
+    "source_count": 3,
     "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
-    "is_new_this_run": true
+    "last_seen": "2026-11-27",
+    "is_new_this_run": false
   },
   {
     "id": "danu-robotics_seed_2026-10-10",
@@ -2314,14 +2320,15 @@
     "issues": [],
     "raw_snippet": "Expanse announced a $5.3 million seed funding round led by Crane Venture Partners, with participation from PXN Ventures and angel investors.",
     "source_urls": [
+      "https://highgrowth.scot/edinburgh-graduates-ai-startup-expanse-raises-5-3m/",
       "https://www.pxnventures.co.uk/expanse-raises-5-3-million-to-eliminate-guesswork-from-ai-computing/"
     ],
-    "source_count": 1,
-    "merge_confidence": null,
+    "source_count": 2,
+    "merge_confidence": "definite",
     "duplicate_of": null,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-23",
-    "is_new_this_run": true
+    "last_seen": "2026-11-27",
+    "is_new_this_run": false
   },
   {
     "id": "harley-haddow_growth_2026-10-21",
@@ -2357,6 +2364,201 @@
     "duplicate_of": null,
     "first_seen": "2026-10-23",
     "last_seen": "2026-10-23",
+    "is_new_this_run": true
+  },
+  {
+    "id": "aqura-systems_unknown_2026-11-25",
+    "company_name": "Aqura Systems",
+    "company_location": "Aberdeen",
+    "company_sectors": [
+      "AI & Machine Learning",
+      "Agritech & Foodtech",
+      "Deep Tech",
+      "Other"
+    ],
+    "sector_normalised": true,
+    "round_type": "Unknown",
+    "round_type_normalised": false,
+    "amount_original": "\u00a32.1m",
+    "amount_gbp_millions": 2.1,
+    "currency_original": "GBP",
+    "investors": [
+      "Archangels",
+      "Scottish Enterprise Investment Fund"
+    ],
+    "lead_investor": "Archangels",
+    "announcement_date": "2026-11-25",
+    "source_url": "https://archangelsonline.com/aqura-systems-raises-2-1m-for-ai-fish-farm-robot-and-appoints-norwegian-salmon-farm-veteran-as-chair/",
+    "source_name": "Archangels",
+    "headline": "Aqura Systems raises \u00a32.1m for AI fish farm robot and appoints Norwegian salmon farm veteran as chair",
+    "summary": "Aberdeen-based Aqura Systems raised \u00a32.1m in a round led by Archangels alongside Scottish Enterprise to develop its MIAbot AI monitoring platform for fish farms.",
+    "confidence": "high",
+    "data_quality_score": 85,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "Aqura Systems has raised \u00a32.1m ... funding round led by Archangels alongside Scottish Enterprise (bdaily).",
+    "source_urls": [
+      "https://archangelsonline.com/aqura-systems-raises-2-1m-for-ai-fish-farm-robot-and-appoints-norwegian-salmon-farm-veteran-as-chair/",
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 2,
+    "merge_confidence": "definite",
+    "duplicate_of": null,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "is_new_this_run": true
+  },
+  {
+    "id": "1nhaler_follow-on_2026-11-03",
+    "company_name": "1Nhaler",
+    "company_location": "Other Scotland",
+    "company_sectors": [
+      "Healthtech",
+      "Other",
+      "SaaS & Enterprise Software"
+    ],
+    "sector_normalised": true,
+    "round_type": "Follow-on",
+    "round_type_normalised": false,
+    "amount_original": "\u00a32.2m",
+    "amount_gbp_millions": 2.2,
+    "currency_original": "GBP",
+    "investors": [
+      "Archangels",
+      "Scottish Enterprise Investment Fund",
+      "BBB Investments"
+    ],
+    "lead_investor": "Archangels",
+    "announcement_date": "2026-11-03",
+    "source_url": "https://www.scottish-enterprise-mediacentre.com/news/1nhaler-secures-gbp-2-2-million-to-continue-late-stage-development",
+    "source_name": "Scottish Enterprise Media Centre",
+    "headline": "1nhaler secures \u00a32.2 million to continue late-stage development",
+    "summary": "Scotland-based 1nhaler raised \u00a32.2m follow-on funding to progress its cardboard dry powder inhaler towards first regulatory approval. Round led by Archangels with Scottish Enterprise and BBB Investments.",
+    "confidence": "high",
+    "data_quality_score": 90,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "The funding round was led by Archangels with support from Scottish Enterprise and BBB Investments.",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+      "https://www.scottish-enterprise-mediacentre.com/news/1nhaler-secures-gbp-2-2-million-to-continue-late-stage-development"
+    ],
+    "source_count": 2,
+    "merge_confidence": "definite",
+    "duplicate_of": null,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "is_new_this_run": true
+  },
+  {
+    "id": "phaser-biomedical_grant_2026-11-09",
+    "company_name": "PhaSER Biomedical",
+    "company_location": "Other Scotland",
+    "company_sectors": [
+      "Other"
+    ],
+    "sector_normalised": false,
+    "round_type": "Grant",
+    "round_type_normalised": true,
+    "amount_original": "\u00a32,000,000",
+    "amount_gbp_millions": 2.0,
+    "currency_original": "GBP",
+    "investors": [],
+    "lead_investor": null,
+    "announcement_date": "2026-11-09",
+    "source_url": "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+    "source_name": "Crunchbase",
+    "headline": "",
+    "summary": "",
+    "confidence": "high",
+    "data_quality_score": 65,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "is_new_this_run": true
+  },
+  {
+    "id": "tilebio_seed_2026-11-11",
+    "company_name": "TileBio",
+    "company_location": "Other Scotland",
+    "company_sectors": [
+      "Other"
+    ],
+    "sector_normalised": false,
+    "round_type": "Seed",
+    "round_type_normalised": true,
+    "amount_original": "\u00a32,261,000",
+    "amount_gbp_millions": 2.261,
+    "currency_original": "GBP",
+    "investors": [],
+    "lead_investor": null,
+    "announcement_date": "2026-11-11",
+    "source_url": "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+    "source_name": "Crunchbase",
+    "headline": "",
+    "summary": "",
+    "confidence": "high",
+    "data_quality_score": 65,
+    "issues": [
+      "investor_unnamed"
+    ],
+    "raw_snippet": "",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
+    "is_new_this_run": true
+  },
+  {
+    "id": "sur-wellness_corporate-round_2026-11-26",
+    "company_name": "Sur Wellness",
+    "company_location": "Other Scotland",
+    "company_sectors": [
+      "Other"
+    ],
+    "sector_normalised": false,
+    "round_type": "Corporate Round",
+    "round_type_normalised": false,
+    "amount_original": null,
+    "amount_gbp_millions": null,
+    "currency_original": "GBP",
+    "investors": [],
+    "lead_investor": null,
+    "announcement_date": "2026-11-26",
+    "source_url": "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2",
+    "source_name": "Crunchbase",
+    "headline": "",
+    "summary": "",
+    "confidence": "high",
+    "data_quality_score": 40,
+    "issues": [
+      "amount_missing",
+      "investor_unnamed"
+    ],
+    "raw_snippet": "",
+    "source_urls": [
+      "https://www.crunchbase.com/discover/funding_rounds/e3120c30307a4df552a2e1c7559da4a2"
+    ],
+    "source_count": 1,
+    "merge_confidence": null,
+    "duplicate_of": null,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27",
     "is_new_this_run": true
   }
 ]

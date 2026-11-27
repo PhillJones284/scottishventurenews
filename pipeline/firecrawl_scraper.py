@@ -347,9 +347,13 @@ def run(date: str | None = None) -> dict[str, int]:
 
 
 if __name__ == "__main__":
-    import sys
+    import argparse
+    ap = argparse.ArgumentParser(description="Stage 1c: firecrawl scraper")
+    ap.add_argument("--date", default=None, help="Run date YYYY-MM-DD (default: today)")
+    args = ap.parse_args()
+    if args.date:
+        datetime.strptime(args.date, "%Y-%m-%d")  # fail on malformed dates before writing any files
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
-    date_arg = sys.argv[1] if len(sys.argv) > 1 else None
-    counts = run(date=date_arg)
+    counts = run(date=args.date)
     for slug, n in counts.items():
         print(f"{slug}: {n} deals")
